@@ -1,0 +1,56 @@
+@use 'variables' as *;
+.header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 10;
+    padding-top: 32px;
+}
+
+.header__inner {
+    display: flex;
+    align-items: center;
+    padding-bottom: 16px;
+    border-bottom: 0.5px solid rgba(255, 255, 255, 0.8);
+}
+
+.header__logo {
+    display: block;
+    height: 24px;
+}
+
+.header__search {
+    flex-grow: 1;
+    max-width: 280px;
+    margin: 0 auto;
+    height: 36px;
+    padding: 0 16px;
+    border: 1px solid #FFFFFF;
+    border-radius: 20px;
+    font-size: 14px;
+    color: #000000;
+    background: transparent;
+
+    &::placeholder {
+        color: #FFFFFF;
+    }
+}
+
+.header__list {
+    display: flex;
+    gap: 32px;
+}
+
+.header__link {
+    color: #FFFFFF;
+    font-size: 14px;
+    text-decoration: none;
+
+    &:hover {
+        color: #e5e2dc;
+    }
+}
+.menu-mob{
+    display: none;
+}

@@ -1,0 +1,74 @@
+@use 'variables' as *;
+.promo {
+    padding: 64px 0;
+    background-color: #FFFFFF;
+}
+
+.promo__title {
+    font-weight: 600;
+    font-size: 48px;
+    line-height: 59px;
+    color: #000000;
+    margin-bottom: 32px;
+}
+
+.promo__list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 32px;
+}
+
+.promo__card {
+    width: 378px;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 32px;
+}
+
+.promo__image {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin-bottom: 12px;
+}
+
+.promo__name {
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 29px;
+    margin-bottom: 8px;
+}
+
+.promo__description {
+    font-size: 14px;
+    line-height: 17px;
+    color: #888888;
+    margin-bottom: 12px;
+}
+
+.promo__prices{
+    display: flex;
+    gap: 32px;
+}
+
+.promo__price {
+    font-weight: 500;
+    line-height: 17px;
+}
+
+.promo__price_old {
+    font-size: 24px;
+    color: #888888;
+    text-decoration: line-through;
+}
+
+.promo__price_current {
+    font-weight: 500;
+    font-size: 24px;
+    color: #000000;
+    
+}
+
+@media (max-width: 820px) {
+    .promo__card { width: 100%; }
+}
